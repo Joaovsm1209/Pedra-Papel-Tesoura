@@ -1,0 +1,108 @@
+/* Reset básico para remover margens padrão */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* Fundo degradê moderno (Roxo para Azul) */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  height: 100vh; /* Altura total da tela */
+  display: flex;
+  justify-content: center;
+  align-items: center; /* Centraliza tudo verticalmente e horizontalmente */
+  color: #333;
+}
+
+/* O cartão branco central */
+.container {
+  background-color: rgba(
+    255,
+    255,
+    255,
+    0.95
+  ); /* Branco com leve transparência */
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2); /* Sombra suave */
+  text-align: center;
+  max-width: 400px;
+  width: 90%; /* Responsivo para celulares */
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  color: #4a4a4a;
+}
+
+p {
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+/* Área dos botões */
+.choices {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  gap: 10px;
+}
+
+button {
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 15px;
+  padding: 15px;
+  font-size: 2.5rem; /* Tamanho do Emoji */
+  cursor: pointer;
+  transition: all 0.2s ease; /* Animação suave */
+  flex: 1; /* Botões ocupam o mesmo espaço */
+}
+
+/* Efeito ao passar o mouse (Hover) */
+button:hover {
+  border-color: #764ba2;
+  transform: translateY(-5px); /* Sobe um pouquinho */
+  background-color: #f8f9fa;
+  box-shadow: 0 5px 15px rgba(118, 75, 162, 0.2);
+}
+
+/* Efeito ao clicar */
+button:active {
+  transform: scale(0.95);
+}
+
+/* Área de resultados */
+.result-area {
+  background-color: #f1f3f5;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.computer-choice {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #888;
+  margin-bottom: 5px;
+}
+
+#mensagem-resultado {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+/* Cores de status */
+.win {
+  color: #2ecc71;
+} /* Verde */
+.lose {
+  color: #e74c3c;
+} /* Vermelho */
+.draw {
+  color: #f39c12;
+} /* Laranja */
